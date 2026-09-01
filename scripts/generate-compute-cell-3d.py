@@ -6,6 +6,8 @@ import bpy
 from mathutils import Vector
 
 
+import utils.transport
+import utils.session
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 OUTPUT_DIR = os.path.join(ROOT, "public", "models")
 GLB_PATH = os.path.join(OUTPUT_DIR, "compute-cell.glb")
